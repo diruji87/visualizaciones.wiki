@@ -1,4 +1,4 @@
-ftp://aftp.cmdl.noaa.gov/products/trends/co2/co2_annmean_mlo.txt
 
+Concentración de CO2 en la admosfera por millones de particulas 
 
 
